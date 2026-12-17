@@ -14,3 +14,4 @@ $lang['searchSyntax'] = 'Wiki-Syntax zusätzlich zum Seiteninhalt durchsuchen';
 $lang['perpage']      = 'Anzahl der Treffer pro Seite';
 $lang['detectTranslation'] = 'Translation Plugin Integration: Zunächst im aktuellen Übersetzungnamensraum suchen';
 $lang['disableQuicksearch'] = 'Schnellsuche deaktivieren (Vorschläge von passenden Seiten IDs)';
+$lang['disableAuthor'] = 'Autor in den Suchergebnissen ausblenden (vermeidet eine Benutzerabfrage pro Treffer)';
