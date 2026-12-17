@@ -154,7 +154,7 @@ class Results extends AbstractGui
             $lastmod = strtotime($doc['modified']);
             $html .= ' <span class="">' . $lang['lastmod'] . ' ' . dformat($lastmod) . '</span>';
         }
-        if (!empty($doc['user'])) {
+        if (!empty($doc['user']) && !$this->getConf('disableAuthor')) {
             $html .= ' <span class="author">' . $this->getLang('author') . ' ' . userlink($doc['user']) . '</span>';
         }
         foreach ($this->query->getFilters() as $filter) {
